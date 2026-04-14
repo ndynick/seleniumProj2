@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\selenium-java-4.41.0\\selenium-chrome-driver-4.41.0.jar",
+        "c:\\selenium-java-4.41.0\\selenium-chromium-driver-4.41.0.jar",
+        "c:\\selenium-java-4.41.0\\testng-7.10.2.jar"
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.compile.nullAnalysis.mode": "automatic"
+}
